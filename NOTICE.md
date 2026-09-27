@@ -15,7 +15,7 @@
 
 ## Trademark
 
-- **"License of Clarity"** is a registered trademark — EUIPO 019206780 (Leomanitai UG).
+- **"License of Clarity"** is a registered trademark — EUIPO 019206780.
 - Use of the mark does not transfer with the content license.
 
 ## Citation / Canonical identifiers
